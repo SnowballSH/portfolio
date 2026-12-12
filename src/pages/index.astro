@@ -145,16 +145,18 @@ const homeSchema = [
       </h2>
       <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
         {skills.map((skill) => (
-  <Panel tier="glass" padding="lg" class="flex flex-col gap-3">
-    <h3 class="font-display text-ink text-xl font-semibold">{skill.title}</h3>
-    <p class="text-ink-secondary grow">{skill.description}</p>
-    <div class="flex flex-wrap gap-2">
-      {skill.tags.map((tag) => (
-        <Badge tone="accent">{tag}</Badge>
-      ))}
-    </div>
-  </Panel>
-))}
+          <Panel tier="glass" padding="lg" class="flex flex-col gap-3">
+            <h3 class="font-display text-ink text-xl font-semibold">
+              {skill.title}
+            </h3>
+            <p class="text-ink-secondary grow">{skill.description}</p>
+            <div class="flex flex-wrap gap-2">
+              {skill.tags.map((tag) => (
+                <Badge tone="accent">{tag}</Badge>
+              ))}
+            </div>
+          </Panel>
+        ))}
       </div>
     </section>
 
@@ -173,49 +175,49 @@ const homeSchema = [
     </section>
 
     {latestPosts.length > 0 && (
-  <section id="writing" class="py-16">
-    <h2 class="font-display text-ink mb-12 text-center text-3xl font-bold md:text-4xl">
-      Latest Writing
-    </h2>
-    <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
-      {latestPosts.map((post) => (
-        <Panel
-          tier="glass"
-          padding="lg"
-          interactive
-          class="relative flex h-full flex-col gap-3"
-        >
-          <time
-            datetime={post.publishedAt.toISOString()}
-            class="text-ink-muted font-mono text-sm"
-          >
-            {postDate.format(post.publishedAt)}
-          </time>
-          <h3 class="font-display text-ink text-xl font-semibold">
-            <Link
-              href={post.url}
-              subtle
-              class="after:absolute after:inset-0 after:content-['']"
+      <section id="writing" class="py-16">
+        <h2 class="font-display text-ink mb-12 text-center text-3xl font-bold md:text-4xl">
+          Latest Writing
+        </h2>
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+          {latestPosts.map((post) => (
+            <Panel
+              tier="glass"
+              padding="lg"
+              interactive
+              class="relative flex h-full flex-col gap-3"
             >
-              {post.title}
-            </Link>
-          </h3>
-          <p class="text-ink-secondary grow">{post.description}</p>
-          <div class="flex flex-wrap gap-2">
-            {post.tags.map((tag) => (
-              <Badge tone="neutral">{tag}</Badge>
-            ))}
-          </div>
-        </Panel>
-      ))}
-    </div>
-    <div class="mt-12 text-center text-lg">
-      <Link href={BLOG_URL} external>
-        All posts →
-      </Link>
-    </div>
-  </section>
-)}
+              <time
+                datetime={post.publishedAt.toISOString()}
+                class="text-ink-muted font-mono text-sm"
+              >
+                {postDate.format(post.publishedAt)}
+              </time>
+              <h3 class="font-display text-ink text-xl font-semibold">
+                <Link
+                  href={post.url}
+                  subtle
+                  class="after:absolute after:inset-0 after:content-['']"
+                >
+                  {post.title}
+                </Link>
+              </h3>
+              <p class="text-ink-secondary grow">{post.description}</p>
+              <div class="flex flex-wrap gap-2">
+                {post.tags.map((tag) => (
+                  <Badge tone="neutral">{tag}</Badge>
+                ))}
+              </div>
+            </Panel>
+          ))}
+        </div>
+        <div class="mt-12 text-center text-lg">
+          <Link href={BLOG_URL} external>
+            All posts →
+          </Link>
+        </div>
+      </section>
+    )}
   </main>
 </Layout>
 

@@ -1,6 +1,6 @@
 ## SnowballSH (Yinuo Huang) Portfolio v2
 
-<img src="./public/favicon.webp" alt="SnowballSH logo" width="96" height="96" />
+<img src="./public/favicon.webp" alt="SnowballSH logo" width="96" height="96">
 
 A modern personal portfolio built with Astro, Tailwind CSS, and Bun.
 
