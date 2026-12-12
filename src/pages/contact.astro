@@ -37,19 +37,21 @@ import Layout from "../layouts/Layout.astro";
           </p>
         </Panel>
         {profiles.map((profile) => (
-  <Panel
-    tier="glass"
-    padding="lg"
-    class="flex min-h-32 flex-col items-center justify-center gap-2 text-center"
-  >
-    <h2 class="font-display text-ink text-xl font-semibold">{profile.label}</h2>
-    <p class="text-lg font-medium">
-      <Link href={profile.url} external>
-        {profile.handle}
-      </Link>
-    </p>
-  </Panel>
-))}
+          <Panel
+            tier="glass"
+            padding="lg"
+            class="flex min-h-32 flex-col items-center justify-center gap-2 text-center"
+          >
+            <h2 class="font-display text-ink text-xl font-semibold">
+              {profile.label}
+            </h2>
+            <p class="text-lg font-medium">
+              <Link href={profile.url} external>
+                {profile.handle}
+              </Link>
+            </p>
+          </Panel>
+        ))}
       </div>
 
       <p

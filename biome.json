@@ -20,6 +20,11 @@
       "tailwindDirectives": true
     }
   },
+  "markdown": {
+    "parser": {
+      "frontmatter": true
+    }
+  },
   "html": {
     "experimentalFullSupportEnabled": true,
     "formatter": {
