@@ -1,8 +1,8 @@
 ---
 title: "Avalanche"
-shortDescription: "The first competitive chess engine written in Zig. Version 4.0.0 is rated 3597 on CCRL Blitz and 3492 on CCRL 40/15, and played in TCEC Season 30."
+shortDescription: "The first competitive chess engine written in Zig. Version 5.0.0 is rated 3666 on CCRL Blitz, and 4.0.0 is rated 3492 on CCRL 40/15 and played in TCEC Season 30."
 date: "2022-02-01"
-updated: "2026-09-26"
+updated: "2026-12-14"
 technologies: ["Zig", "NNUE", "SIMD", "Search"]
 featured: true
 status: "completed"
@@ -10,8 +10,8 @@ image: "/avalanche.webp"
 imageAlt: "Avalanche logo: a black elephant and a white horse clashing amid shattering ice"
 githubUrl: "https://github.com/SnowballSH/Avalanche"
 links:
-  - label: "Download v4.0.0"
-    url: "https://github.com/SnowballSH/Avalanche/releases/tag/v4.0.0"
+  - label: "Download v5.0.0"
+    url: "https://github.com/SnowballSH/Avalanche/releases/tag/v5.0.0"
     type: "other"
   - label: "CCRL"
     url: "https://computerchess.org.uk/ccrl/4040/cgi/engine_details.cgi?match_length=30&each_game=0&print=Details&each_game=0&eng=Avalanche%204.0.0%2064-bit"
@@ -29,10 +29,10 @@ Avalanche is an open-source chess engine and the first competitive one written i
 
 ## Results
 
-- **CCRL Blitz:** 3597 for version 4.0.0, up from 3417 for 3.0.0.
+- **CCRL Blitz:** [3666 for version 5.0.0](https://computerchess.org.uk/404/cgi/engine_details.cgi?print=Details&each_game=1&eng=Avalanche%205.0.0%2064-bit#Avalanche_5_0_0_64-bit), up from 3597 for 4.0.0.
 - **CCRL 40/15:** 3492 for version 4.0.0, up from 3343 for 3.0.0.
-- **TCEC:** among the top 32 engines at TCEC Swiss 6 in 2024, and back for TCEC Season 30 in 2026 with version 4.0.0.
-- In testing, 4.0.0 beats Stockfish 11 by 88 Elo.
+- **TCEC:** among the top 32 engines at TCEC Swiss 6 in 2024, and sixth of 11 in the TCEC Season 30 Category 2 Playoff in 2026 with version 4.0.0.
+- In testing, 5.0.0 is about 100 Elo stronger than 4.0.0, with strength between Stockfish 12 and Stockfish 13.
 
 ## How it works
 
