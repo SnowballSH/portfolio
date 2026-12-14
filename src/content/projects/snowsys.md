@@ -31,7 +31,7 @@ SnowSys is the personal infrastructure behind everything I host: this portfolio,
 - **One front door.** Caddy is the only public ingress and terminates TLS for every hostname. Services run as rootless Podman containers under systemd Quadlets, bound to loopback.
 - **Private by default.** Admin surfaces require both membership in a WireGuard mesh and single sign-on with two-factor authentication, and secrets live in a dedicated secret store.
 - **Backups that are tested.** Encrypted, append-only backups go to S3 with object lock, and restores are rehearsed off-host. The whole stack has been rebuilt on new infrastructure from its change history and backups with nothing lost.
-- **Observed from inside and out.** Prometheus and Grafana on the host, plus scheduled black-box checks of every public endpoint from outside.
+- **Observed from inside and out.** Prometheus on the host, plus scheduled black-box checks of every public endpoint from outside.
 
 ## Components I built for it
 

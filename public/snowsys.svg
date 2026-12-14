@@ -105,7 +105,7 @@
       <rect x="460" y="220" width="136" height="44" rx="10" fill="#1b3558" />
       <text x="528" y="248" text-anchor="middle">snowdeploy</text>
       <rect x="604" y="220" width="136" height="44" rx="10" fill="#1b3558" />
-      <text x="672" y="248" text-anchor="middle">grafana</text>
+      <text x="672" y="248" text-anchor="middle">prometheus</text>
       <rect x="460" y="274" width="136" height="44" rx="10" fill="#1b3558" />
       <text x="528" y="302" text-anchor="middle">SSO</text>
       <rect x="604" y="274" width="136" height="44" rx="10" fill="#1b3558" />
